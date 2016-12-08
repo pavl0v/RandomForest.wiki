@@ -23,7 +23,7 @@ Criteria to stop recursion:
 Decision tree will be generated and training set will be divided on a number of categories (terminal nodes) as a result.
 
 ## Random forest
-A forest is a number of trees. And what is a “random” forest? It is a number of decision trees generated based on a random subset of initial training set. Important thing is that any random subset to generate decision tree can contain duplicate training items. Each tree of a forest makes its prediction; a prediction of a forest is an arithmetic mean of all trees predictions.
+A forest is a number of trees. And what is a "random" forest? It is a number of decision trees generated based on a random subset of initial training set. Important thing is that any random subset to generate decision tree can contain duplicate training items. Each tree of a forest makes its prediction; a prediction of a forest is an arithmetic mean of all trees predictions.
 
 ## Library
 First prepare Microsoft Excel file with training data in a format like below:
