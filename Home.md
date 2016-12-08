@@ -1,4 +1,6 @@
 ## Decision tree
 Random forest is a method for classification, regression and some kind of prediction. The method is based on decision tree definition as a binary tree-like graph of decisions and possible consequences.
+
 [image]
+
 The image above shows a possible decision tree for a training set of items with three features X, Y and Z. Z is the resolution feature to classify items by. Usually resolution feature contain categorical values; for numerical version of algorithm categorical values should be replaced by numeric codes. A training set is a number of items with known values of Z. Each terminal node contains a number of items from training set after the decision tree has been generated, and average value of Z feature can be calculated as an arithmetic mean and may be considered as a predicted value. For example, there is an item {X=9, Y=3, Z=?} and prediction of a value of Z feature is required. After the descent according to the tree graph and conditions, we could say Z is equal to arithmetic mean of Z values for training items from terminal node #4.
