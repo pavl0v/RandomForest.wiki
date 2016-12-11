@@ -40,6 +40,8 @@ where X, Y, Z – feature names of training item (values for each feature are kn
 
 Library usage:
 ```c#
+using RandomForest.Lib.Numerical.Interfaces;
+
 // Parameters to "grow" the forest
 ForestGrowParameters p = new ForestGrowParameters
 {
@@ -47,7 +49,7 @@ ForestGrowParameters p = new ForestGrowParameters
 	ExportToJson = true,
 	ResolutionFeatureName = [name of the feature to classify training items by],
 	ItemSubsetCountRatio = [ratio to get a number of training items to form subset and generate tree],
-	LearnDataPath = [path to training data MS Excel file],
+	TrainigDataPath = [path to training data MS Excel file],
 	MaxItemCountInCategory = [max number of items in a terminal node],
 	TreeCount = [number of trees to generate],
 	SplitMode = [RSS or Gini]
