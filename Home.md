@@ -56,7 +56,7 @@ ForestGrowParameters p = new ForestGrowParameters
 };
 
 // Method to "grow" the forest
-IForest forest = new Forest();
+IForest forest = ForestFactory.Create();
 forest.GrowAsync(p);
 
 // Method to make a prediction for an item
