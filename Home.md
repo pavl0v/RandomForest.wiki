@@ -1,12 +1,12 @@
 ## Decision tree
-[Random Forest](https://en.wikipedia.org/wiki/Random_forest) is a method for classification, regression and some kind of prediction. The method is based on decision tree definition as a binary tree-like graph of decisions and possible consequences.
+[Random Forest](https://en.wikipedia.org/wiki/Random_forest) is a method for classification, regression and some kind of prediction. The method is based on [decision tree](https://en.wikipedia.org/wiki/Decision_tree) definition as a binary tree-like graph of decisions and possible consequences.
 
 ![decision tree](https://github.com/pavl0v/RandomForest/blob/master/Images/decision-tree.png)
 
 The image above shows a possible decision tree for a training set of items with three features X, Y and Z. Z is the resolution feature to classify items by. Usually resolution feature contain categorical values; for numerical version of algorithm categorical values should be replaced by numeric codes. A training set is a number of items with known values of Z. Each terminal node contains a number of items from training set after the decision tree has been generated, and average value of Z feature can be calculated as an arithmetic mean and may be considered as a predicted value. For example, there is an item {X=9, Y=3, Z=?} and prediction of a value of Z feature is required. After the descent according to the tree graph and conditions, we could say Z is equal to arithmetic mean of Z values for training items from terminal node #4.
 
 ## Generation of decision tree
-The algorithm to generate a decision tree is recursive. Every iteration finds the best way to split a current training subset into two parts and get a dividing condition. Which division is the best? There are some criteria. "Gini coefficient" is more suitable for the case of categorical values (classification). Since example values are numerical (regression), "RSS (residual sum of squares)" criteria will be applied, but "Gini coefficient" is an option as well.
+The algorithm to generate a decision tree is recursive. Every iteration finds the best way to split a current training subset into two parts and get a dividing condition. Which division is the best? There are some criteria. [Gini coefficient](https://en.wikipedia.org/wiki/Gini_coefficient) is more suitable for the case of categorical values (classification). Since example values are numerical (regression), [RSS](https://en.wikipedia.org/wiki/Residual_sum_of_squares) (residual sum of squares) criteria will be applied, but Gini coefficient is an option as well.
 
 The following steps describe splitting algorithm in general. For each feature (except resolution feature, Z in the example above):
 
