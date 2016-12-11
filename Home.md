@@ -83,6 +83,7 @@ Example trainig set:
 [image3]
 
 Here are some resolution hits. Note that any resolution has a random component and any fractional value should be rounded to nearest integer (for the given example training set):
+
 1. X = 2.5, Y = 1.75, Z => 1
 2. X = 3, Y = 3, Z => 0
 3. X = 4, Y = 5, Z => 1.992 (2)
