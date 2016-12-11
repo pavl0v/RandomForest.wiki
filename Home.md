@@ -1,5 +1,5 @@
 ## Decision tree
-Random forest is a method for classification, regression and some kind of prediction. The method is based on decision tree definition as a binary tree-like graph of decisions and possible consequences.
+[Random Forest](https://en.wikipedia.org/wiki/Random_forest) is a method for classification, regression and some kind of prediction. The method is based on decision tree definition as a binary tree-like graph of decisions and possible consequences.
 
 ![decision tree](https://github.com/pavl0v/RandomForest/blob/master/Images/decision-tree.png)
 
