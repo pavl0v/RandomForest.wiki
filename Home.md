@@ -67,7 +67,7 @@ double z = forest.Resolve(item);
 ```
 ## Application
 
-[image2]
+![application.png](https://github.com/pavl0v/RandomForest/blob/master/Images/application.png)
 
 1. Select Microsoft Excel file with trainig set data
 2. Select folder to save Json files
