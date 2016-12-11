@@ -67,7 +67,7 @@ double z = forest.Resolve(item);
 ```
 ## Application
 
-![application.png](https://github.com/pavl0v/RandomForest/blob/master/Images/application.png)
+![application](https://github.com/pavl0v/RandomForest/blob/master/Images/application.png)
 
 1. Select Microsoft Excel file with trainig set data
 2. Select folder to save Json files
@@ -80,7 +80,7 @@ double z = forest.Resolve(item);
 
 Example trainig set:
 
-[image3]
+![training set diagram](https://github.com/pavl0v/RandomForest/blob/master/Images/training-set-diagram.png)
 
 Here are some resolution hits. Note that any resolution has a random component and any fractional value should be rounded to nearest integer (for the given example training set):
 
