@@ -65,3 +65,19 @@ item.SetValue("X", 1.23);
 item.SetValue("Y", 2.05);
 double z = forest.Resolve(item);
 ```
+## Application
+
+[image2]
+
+1. Select Microsoft Excel file with trainig set data
+2. Select folder to save Json files
+3. Input name of resolution feature (Z in training-data-sample.xlsx)
+4. Set number of trees
+5. Set max number of items in category/leaf (recommended 5-10)
+6. Set training subset count ratio (affects on algorithm duration, depends on training set count)
+7. Click "Generate" button and wait until progress reach 100%
+8. After generation complete, list of item feature names appear (X, Y in training-data-sample.xlsx). Input corresponded values and click "Resolve" button to get a prediction for resolution feature (Z)
+
+Example trainig set:
+
+[image3]
