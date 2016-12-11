@@ -88,4 +88,4 @@ Here are some resolution hits. Note that any resolution has a random component a
 2. X = 3, Y = 3, Z => 0
 3. X = 4, Y = 5, Z => 1.992 (2)
 4. X = 5, Y = 5, Z => 2
-5. X = 3.8, Y = 4, Z => 1,54804761904762 (2)
+5. X = 3.8, Y = 4, Z => 1.54804761904762 (2)
