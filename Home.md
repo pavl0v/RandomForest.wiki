@@ -38,7 +38,7 @@ X | Y | Z
 
 where X, Y, Z – feature names of training item (values for each feature are known, Z is a resolution feature and contain numeric codes for a categorical description of classes). Please mind the current version of library does not validate the data file.
 
-Library usage:
+[Library](https://github.com/pavl0v/RandomForest) usage:
 ```c#
 using RandomForest.Lib.Numerical.Interfaces;
 
